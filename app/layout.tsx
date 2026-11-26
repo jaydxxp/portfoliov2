@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   creator: "Jaydeep Wagaskar",
   publisher: "Jaydeep Wagaskar",
 
-  metadataBase: new URL("https://jaydeepw.tech"),
+  metadataBase: new URL("https://jaydeepw.work"),
 
   alternates: {
     canonical: "/", 
@@ -78,7 +78,7 @@ export const metadata: Metadata = {
     title: "Jaydeep Wagaskar – Full Stack Developer & UI/UX Designer",
     description:
       "Full Stack Developer & UI/UX Designer crafting modern full-stack web applications and thoughtful user interfaces.",
-    url: "https://jaydeep.tech",
+    url: "https://jaydeepw.work",
     siteName: "Jaydeep Wagaskar",
     type: "website",
     locale: "en_US",
