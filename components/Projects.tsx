@@ -29,7 +29,7 @@ export default function Projects() {
             <ProjectCard
               title="KeyType"
               description="This is a Typing Speed Test Platform which showcase the typing speed of the user with various shaders and a virtual keyboard with interactions"
-              website="https://keytype.jaydeepw.tech/"
+              website="https://keytype.jaydeepw.work/"
               github="https://github.com/jaydxxp/keytype"
               frameworks={[
                 <FrameworkIcon icon={<ReactIcon />} name="React" />,
@@ -77,7 +77,7 @@ export default function Projects() {
   title="Chalk AI"
   description="An AI-powered whiteboard assistant that transforms rough sketches into clear, professional diagrams using AI, voice input, and multiple image models."
   image="/ChalkAI.png"
-  website="https://chalk-ai.jaydeepw.tech"
+  website="https://chalk-ai.jaydeepw.work"
   github="https://github.com/jaydxxp/ChalkAI"
   frameworks={[
     <FrameworkIcon icon={<NextJs />} name="Next.js" />,
